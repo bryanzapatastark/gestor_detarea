@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gestor de Tareas</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Gestor de Tareas</h1>
+
+    <form id="formulario-tarea">
+      <input type="text" id="titulo" placeholder="Título de la tarea" required />
+      <input type="date" id="fecha" required />
+      <button type="submit">Agregar Tarea</button>
+    </form>
+
+    <div class="filtros">
+      <label>Filtrar:
+        <select id="filtro">
+          <option value="todas">Todas</option>
+          <option value="ejecucion">En ejecución</option>
+          <option value="finalizadas">Finalizadas</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="contador" id="contador"></div>
+
+    <ul id="lista-tareas"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
